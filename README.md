@@ -124,3 +124,7 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+---
+
+**Mohan Lal** · [Portfolio](https://mhnuk2007.tech/) · [LinkedIn](https://www.linkedin.com/in/mhnuk2007/) · [GitHub Profile](https://github.com/mhnuk2007)
